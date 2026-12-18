@@ -53,6 +53,7 @@ flowchart TD
     B --> A
 ```
 
+
 ## ⚙️ How It Works
 
 1. The user enters a query through the chatbot interface.
